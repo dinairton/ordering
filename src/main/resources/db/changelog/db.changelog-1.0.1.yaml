@@ -1,0 +1,50 @@
+databaseChangeLog:
+  - preConditions:
+      - runningAs:
+          username: root
+      - dbms:
+          type: mariadb
+  - changeSet:
+      id: 1.0.1
+      author: dinairton.rodrigues
+      labels: client
+      changes:
+        - createTable:
+            tableName: client
+            columns:
+              - column:
+                  name: id
+                  type: varchar(255)
+                  constraints:
+                    primaryKey: true
+                    nullable: false
+              - column:
+                  name: first_name
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: last_name
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: phone_number
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: email
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: installation_address
+                  type: varchar(255)
+                  constraints:
+                    nullable: false
+              - column:
+                  name: installation_date
+                  type: datetime
+                  constraints:
+                    nullable: false
