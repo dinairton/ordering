@@ -22,7 +22,7 @@ public class OrderingService {
     private final ClientRepository clientRepository;
     private final OrderRepository orderRepository;
 
-    public OrderDto process(OrderDto orderDto) {
+    public OrderDto create(OrderDto orderDto) {
 
         ClientDto clientDto = orderDto.getClient();
         Client client = new Client();

@@ -25,7 +25,7 @@ public class OrderingController {
     @PostMapping(value="/create")
     public ResponseEntity<OrderDto> create(@Valid @RequestBody OrderDto dto) {
         logger.info("Processing ordering....");
-        return ResponseEntity.ok(orderingService.process(dto));
+        return ResponseEntity.ok(orderingService.create(dto));
     }
 
 }
