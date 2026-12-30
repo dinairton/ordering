@@ -3,14 +3,12 @@ package com.ordering.service;
 import com.ordering.dto.ClientDto;
 import com.ordering.dto.OrderDto;
 import com.ordering.dto.ProductDto;
-import com.ordering.dto.StatusProductEnum;
 import com.ordering.entity.Client;
 import com.ordering.entity.Order;
 import com.ordering.entity.Product;
 import com.ordering.repository.ClientRepository;
 import com.ordering.repository.OrderRepository;
 import lombok.RequiredArgsConstructor;
-import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Service;
 
 import java.util.ArrayList;
