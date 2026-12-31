@@ -61,17 +61,7 @@ flowchart LR
 
 ### 1. Start MariaDB
 
-Use an existing MariaDB instance or start a local development container:
-
-```bash
-export SPRING_DATASOURCE_PASSWORD='replace-with-local-password'
-docker run -d --name ordering-db \
-  -p 127.0.0.1:3306:3306 \
-  -e MARIADB_ROOT_PASSWORD="$SPRING_DATASOURCE_PASSWORD" \
-  -e MARIADB_DATABASE=ordering \
-  -v ordering-db-data:/var/lib/mysql \
-  mariadb:11.4
-```
+If the dependencies are not already running, the following Docker compose on ordertaking project:
 
 Wait until the database is ready before starting the application. This is a suggested development command, not a Docker Compose file supplied by the project.
 
