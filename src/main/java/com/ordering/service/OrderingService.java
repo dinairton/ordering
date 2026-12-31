@@ -3,6 +3,7 @@ package com.ordering.service;
 import com.ordering.dto.ClientDto;
 import com.ordering.dto.OrderDto;
 import com.ordering.dto.ProductDto;
+import com.ordering.dto.StatusProductEnum;
 import com.ordering.entity.Client;
 import com.ordering.entity.Order;
 import com.ordering.entity.Product;
@@ -43,7 +44,7 @@ public class OrderingService {
             product.setOrder(order);
             product.setProductName(productDto.getProductName());
             product.setPackageName(productDto.getPackageName());
-            product.setStatus(productDto.getStatus());
+            product.setStatus(StatusProductEnum.Approved);
 
             order.getProducts().add(product);
         }
